@@ -9,6 +9,7 @@ baseurl: '/cv' #change it according to your repository name
 yourname: Satyavrat Sharma  ## put your name
 title: 'Student &amp; Web Developer'  ## your title
 location: New Delhi, India
+dob: January 21, 1999
 
 # Contact Information
 pmail: thisissatyavrat@gmail.com
