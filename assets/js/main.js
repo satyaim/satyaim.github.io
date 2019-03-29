@@ -294,18 +294,18 @@ jQuery(document).ready(function($) {
     function initialize() {
         map = new GMaps({
             div: '#map',
-            lat: -37.817917,
-            lng: 144.965065,
+            lat: 28.64785,
+            lng: 77.1148,
             zoom: 16
 
         });
         map.addMarker({
-            lat: -37.81792,
-            lng: 144.96506,
+            lat: 28.64785,
+            lng: 77.1148,
             title: 'Marker with InfoWindow',
-            icon: 'images/pins-map/map-marker.png',
+            icon: 'images/favicon/favicon.ico',
             infoWindow: {
-                content: '<p>Melbourne Victoria, 300, Australia</p>'
+                content: '<p>Subhash Nagar, New Delhi, India</p>'
             }
         });
     }
