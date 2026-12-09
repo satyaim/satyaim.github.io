@@ -1,319 +1,136 @@
----
-layout: default
----
-
-
-<!--[if lt IE 7]>
-        <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
-<![endif]-->
-
-<!-- Laoding page -->
-<!--div id="preloader"><div id="spinner"></div></div-->
-
-<!-- .slideshow -->
-<ul class="cb-slideshow" id="cb_slideshow" style="display:none">
-    <li><span>Image 01</span><div></div></li>
-    <li><span>Image 02</span><div></div></li>
-    <li><span>Image 03</span><div></div></li>
-    <li><span>Image 04</span><div></div></li>
-    <li><span>Image 05</span><div></div></li>
-    <li><span>Image 06</span><div></div></li>
-</ul> 
-<!-- /.slideshow --> 
-
-<!-- .wrapper --> 
-<div class="wrapper">
-
-<!--- .Content --> 
-<section class="tab-content">
-<div class="container">
-
-<div class="row">
-
-<div class="col-md-12">
-
-<div class="row">   
-
-<!-- profile -->
-<div class="col-md-3 widget-profil">
-<div class="row">
-
-    <!-- Profile Image -->
-    <div class="col-lg-12 col-md-12 col-sm-3 col-xs-12 ">
-    	 
-		 
-                                
-         <!--div class="image-holder one" id="pic_prof_1" style="display:block">
-        
-                <img class="head-image up circle" src="images/img/up.png" width="150" height="150" alt="" />
-                <img class="head-image up-left circle" src="images/img/upleft.png" width="150" height="150" alt="" />
-                <img class="head-image left circle" src="images/img/left.png" width="150" height="150" alt="" />
-                <img class="head-image down-left circle" src="images/img/downleft.png" width="150" height="150" alt="" />
-                <img class="head-image down circle" src="images/img/down.png" width="150" height="150" alt="" />
-                <img class="head-image down-right circle" src="images/img/downright.png" width="150" height="150" alt="" />
-                <img class="head-image right circle" src="images/img/right.png" width="150" height="150" alt="" />
-                <img class="head-image up-right circle" src="images/img/upright.png" width="150" height="150" alt="" />
-                <img class="head-image front circle" src="images/img/front.png" width="150" height="150" alt="" />
-                
-        </div-->
-        
-        <!-- style for simple image profile -->		
-   		<div class="circle-img" id="pic_prof_2" style="display:block"></div>
-       
-    
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Satyavrat Sharma is a software engineer building AI experiences and scalable products.">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>Satyavrat Sharma | Software Engineer</title>
+  <link rel="icon" href="images/favicon/favicon.ico">
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Satyavrat Sharma, home">satya<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="mailto:thisissatyavrat@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <!-- End Profile Image -->
-  
-    <!-- Begin profile information -->
-    <div class="col-lg-12 col-md-12 col-sm-9 col-xs-12">
-        <!-- Profile info -->
-        <div id="profile_info">
-            <h1 id="name" class="transition-02">{{ site.yourname }}</h1>
-            <h4 class="line">{{ site.title }}</h4>
-            <h6><span class="fa fa-map-marker"></span> {{ site.location }}</h6>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Software engineer · Bengaluru, India</p>
+        <h1>Hi, I'm Satyavrat.<br><span>I build things that make a difference.</span></h1>
+        <p class="hero-description">I'm a software engineer at Microsoft, building AI-powered experiences and reliable products for people at scale. Outside of work, I like turning ideas into things you can actually use.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="mailto:thisissatyavrat@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
-        <!-- End Profile info -->  
-    	
-        
-        <!-- Profile Description -->
-        <div id="profile_desc">
-            <p>
-            	I'm an undergraduate student currently studying at Birla Institute Of Technology & Sciences, Pilani. Welcome to my Personal Website.
-            </p>
-            
+      </div>
+      <div class="hero-aside" aria-label="Current role">
+        <span class="aside-label">Currently building</span>
+        <div class="aside-symbol" aria-hidden="true">✳</div>
+        <p>AI experiences<br>at <strong>Microsoft</strong></p>
+        <span class="aside-footer">Since 2021 <span aria-hidden="true">↗</span></span>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="Selected impact">
+      <div class="container impact-grid">
+        <div><strong>350K+</strong><span>partners served by a re-architected data pipeline</span></div>
+        <div><strong>94%</strong><span>of incidents auto-mitigated with SRE Agent</span></div>
+        <div><strong>&lt;1s</strong><span>p95 page load time, down from 8 seconds</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / Selected work</p><h2>Making complex things<br><em>feel simple.</em></h2></div>
+        <p>From intelligent experiences to the systems behind them, I enjoy building products that make people's work easier.</p>
+      </div>
+      <div class="work-list">
+        <article class="work-item">
+          <div class="work-number">01</div>
+          <div><p class="work-meta">Microsoft · AI &amp; product</p><h3>Agentic experiences for partners</h3></div>
+          <p>Productionized an AI agent for the Referrals workspace in Partner Center, helping partners act on leads and opportunities across chat, UX, and Teams.</p>
+        </article>
+        <article class="work-item">
+          <div class="work-number">02</div>
+          <div><p class="work-meta">Microsoft · Reliability</p><h3>A better on-call experience</h3></div>
+          <p>Helped onboard 21 teams to Azure SRE Agent. Median incident mitigation time fell from 2.3 days to 70 minutes.</p>
+        </article>
+        <article class="work-item">
+          <div class="work-number">03</div>
+          <div><p class="work-meta">Microsoft · Data &amp; search</p><h3>Search and systems at scale</h3></div>
+          <p>Built hybrid solution search and re-architected a partner data pipeline, reducing processing time from over 48 hours to about 3 hours.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container section">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / Side projects</p><h2>Curiosity, <em>shipped.</em></h2></div>
+          <p>A few things I've built to explore new ideas, learn in public, and have a little fun.</p>
         </div>
-        <!-- End Profile Description -->  
-    	
-        
-        <!-- Name -->
-         <div id="profile_social">
-            <h6>My Social Profiles</h6>
-            <a href="{{site.github}}"><i class="fa fa-github"></i></a>
-			<a href="{{site.linkedin}}"><i class="fa fa-linkedin"></i></a>
-            <a href="{{site.facebook}}"><i class="fa fa-facebook"></i></a>
-            <!--a href="{{site.twitter}}"><i class="fa fa-twitter"></i></a-->
-            <!--a href="{{site.dribbble}}"><i class="fa fa fa-dribbble"></i></a-->
-            <!--a href="{{site.foursquare}}"><i class="fa fa-foursquare"></i></a-->
-            <div class="clear"></div>
-        </div>
-        <!-- End Name -->  
-
-        <!--div id="profile_desc">
-            <p>
-                More Templates <a href="https://github.com/jekyller" target="_blank" title="jekyller" class="a-footer">Jekyller</a> and <a href="https://themeforest.net/item/flexyvcard-responsive-vcard-template-/7158750" target="_blank" title="flexycodes" class="a-footer">Flexycodex</a>
-            </p>
-
-        </div-->
-
-    </div>
-    <!-- End profile information -->
-  
-</div>                                      
-</div> 
-<!-- end profile -->
-
-<div class="col-md-9 flexy_content" style="padding-left: 0;padding-right: 0;">
-
-<!-- verticalTab menu -->
-<div id="verticalTab">
-
-    <ul class="resp-tabs-list">
-        <li class="tabs-profile hi-icon-wrap hi-icon-effect-5 hi-icon-effect-5a profile" data-tab-name="profile">			
-            <span class="tite-list">profile</span>
-            <i class="fa fa-user icon_menu icon_menu_active"></i>
-        </li>
-
-        <li class="tabs-resume hi-icon-wrap hi-icon-effect-5 hi-icon-effect-5a" data-tab-name="resume"> 
-            <span class="tite-list">resume</span>
-            <i class="fa fa-tasks icon_menu"></i>
-        </li>
-
-        <li class="tabs-portfolio hi-icon-wrap hi-icon-effect-5 hi-icon-effect-5a" data-tab-name="portfolio"> 
-            <span class="tite-list">portfolio</span>
-            <i class="fa fa-briefcase icon_menu"></i>
-        </li>
-
-        <li class="tabs-blog hi-icon-wrap hi-icon-effect-5 hi-icon-effect-5a" data-tab-name="blog">
-            <span class="tite-list">blog</span>
-            <i class="fa fa-bullhorn icon_menu"></i>
-        </li>
-
-        <li class="tabs-contact hi-icon-wrap hi-icon-effect-5 hi-icon-effect-5a" data-tab-name="contact" style="margin-bottom: 48px !important;"> 
-            <span class="tite-list">contact</span>
-            <i class="fa fa-envelope icon_menu"></i> 
-        </li>
-
-        <a href="#" id="print"><i class="fa fa-print icon_print"></i> </a>
-        <a href="https://satyaim.github.io/pdf/SatyavratSharma.pdf" target="_blank" id="downlowd"><i class="fa fa-download icon_print"></i> </a>
-    </ul>
-    <!-- /resp-tabs-list -->
-
-
-
-<!-- resp-tabs-container --> 
-<div class="resp-tabs-container">
-
-{% include /profile.html %}
-
-{% include /cv.html %}
-
-
-{% include /portfolio.html %}
-
-
-{% include /blog.html %}
-
-{% include /contact.html %}
-
-
-</div>
-<!-- End #resp-tabs-container --> 
-
-</div><!-- End verticalTab -->
-
-</div><!-- End flexy_content -->
-
-
-</div><!-- End row -->
-
-</div><!-- End col-md-12 -->
-
-</div><!-- End row -->
-
-</div><!-- End container -->
-
-</section>
-<!-- End Content -->
-
-</div>
-<!-- End wrapper -->
-
-<!-- Switcher -->
-<!-- <div id="custumize-style">
-    <h2>Style Selector<a href="#" class="switcher"><i class="fa fa-cogs icon-switcher"></i></a></h2>
-    <div>
-        <h3>Theme Color</h3>
-        <ul class="colors-style" id="color1">
-
-            <li><a href="#" class="gray"></a></li>
-            <li><a href="#" class="green"></a></li>
-            <li><a href="#" class="blue"></a></li>
-            <li><a href="#" class="red"></a></li>
-            <li><a href="#" class="yellow"></a></li>
-
-            <li><a href="#" class="DarkBlue"></a></li>
-            <li><a href="#" class="orange"></a></li>
-            <li><a href="#" class="rose"></a></li>
-            <li><a href="#" class="lightseagreen"></a></li>
-            <li><a href="#" class="darkolivegreen"></a></li>
-
-        </ul>
-    </div>
-    <div> 
-
-        <h3 class="layouts">Profile Image</h3>
-        <div id="show">
-
-            <div class="clean-check">
-
-                <input type="radio" id="r1" name="style_profile" value="style_profile_1" checked="checked" />
-                <label for="r1"><span></span>Rotating image</label>
-
-                <input type="radio" id="r2" name="style_profile" value="style_profile_2" />
-                <label for="r2"><span></span>Fixed image</label>
-
+        <div class="project-grid">
+          <article class="project-card project-tennis">
+            <div class="project-top"><span>AI / Sports</span><span>01</span></div>
+            <div class="project-art" aria-hidden="true"><span>✳</span></div>
+            <div class="project-content">
+              <h3>Tennis Coach AI</h3>
+              <p>Upload a tennis video and get coaching cues powered by ball tracking, posture recognition, and AI analysis.</p>
+              <a href="https://gentle-water-07018a50f.2.azurestaticapps.net/">Explore Tennis Coach AI <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
-
-
-        
-        <h3 class="layouts">Page Builder</h3>
-        <div id="show">
-            <div class="clean-check" style="padding-left: 30px;">
-
-                <input type="radio" id="pb1" name="page_builder" value="http://demo.flexy-codes.com/FlexyVcard"  checked />
-                <label for="pb1"><span></span>Style 1</label>
-
-                <input type="radio" id="pb2" name="page_builder" value="page-builder-2.html"  />
-                <label for="pb2"><span></span>Style 2</label>
-
-                <input type="radio" id="pb3" name="page_builder" value="page-builder-3.html"  />
-                <label for="pb3"><span></span>Style 3</label>
-
-                <input type="radio" id="pb4" name="page_builder" value="page-builder-4.html"  />
-                <label for="pb4"><span></span>Style 4</label>
+          </article>
+          <article class="project-card project-stocks">
+            <div class="project-top"><span>Finance / AI</span><span>02</span></div>
+            <div class="project-art" aria-hidden="true"><span>↗</span></div>
+            <div class="project-content">
+              <h3>Personal Stock Screener</h3>
+              <p>Explore stocks, indices, and sector rotation with screening tools and AI insights built on open data.</p>
+              <a href="https://wonderful-flower-011450400.4.azurestaticapps.net/">Explore the screener <span aria-hidden="true">↗</span></a>
             </div>
-        </div>      
-
-        <h3 class="layouts">Page Animation</h3>
-        <div id="show">
-
-            <select name="one" class="dropdown-select">
-                <optgroup label="Bouncing Entrances">
-                    <option value="bounceIn" selected>bounceIn</option>
-                    <option value="bounceInDown">bounceInDown</option>
-                    <option value="bounceInLeft">bounceInLeft</option>
-                    <option value="bounceInRight">bounceInRight</option>
-                    <option value="bounceInUp">bounceInUp</option>
-                </optgroup>
-
-                <optgroup label="Fading Entrances">
-                    <option value="fadeIn">fadeIn</option>
-                    <option value="fadeInDown">fadeInDown</option>
-                    <option value="fadeInLeft">fadeInLeft</option>
-                    <option value="fadeInRight">fadeInRight</option>
-                    <option value="fadeInUp">fadeInUp</option>
-                </optgroup>      
-            </select>
-
-        </div>
-
-        <h3 class="layouts" style="padding-top:5px">Background Style</h3>
-        <div id="show">
-
-            <div class="clean-check">
-
-				<input type="radio" id="s1" name="layout" value="bg_color" checked="checked" />
-                <label for="s1"><span></span>Color</label>
-                
-                <input type="radio" id="s2" name="layout" value="bg_slider" />
-                <label for="s2"><span></span>Slider</label>
-
+          </article>
+          <article class="project-card project-roads">
+            <div class="project-top"><span>Experiment / Game</span><span>03</span></div>
+            <div class="project-art" aria-hidden="true"><span>∞</span></div>
+            <div class="project-content">
+              <h3>Slow Roads</h3>
+              <p>A vibe-coded browser game built with open-source resources and hardware-accelerated graphics.</p>
+              <a href="https://kind-grass-0285a2200.7.azurestaticapps.net/">Play Slow Roads <span aria-hidden="true">↗</span></a>
             </div>
-
+          </article>
         </div>
+      </div>
+    </section>
 
+    <section class="section container about" id="about">
+      <div><p class="eyebrow">03 / A little about me</p><h2>Engineer by trade.<br><em>Curious by nature.</em></h2></div>
+      <div class="about-copy">
+        <p>I studied computer science and mathematics at BITS Pilani, and now build software at Microsoft. My work spans AI agents, search, data platforms, and making products faster and more reliable.</p>
+        <p>I like learning by building, whether that's a practical tool, an AI experiment, or a browser game. My work has also been recognized at the Microsoft Global Hackathon in 2022 and 2024.</p>
+        <div class="about-links">
+          <a href="https://github.com/satyaim">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://linkedin.com/in/satyavrat-sharma">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><p class="eyebrow">Have an idea or just want to say hi?</p><h2>Let's connect<span>.</span></h2></div>
+      <a class="button button-light" href="mailto:thisissatyavrat@gmail.com">Drop me a note <span aria-hidden="true">↗</span></a>
     </div>
-
-    <div> 
-        <h3>Background Color</h3>
-        <ul class="colors-style bgsolid" id="bgsolid">
-            <li><a href="#" class="gray-bg"></a></li>
-            <li><a href="#" class="green-bg"></a></li>
-            <li><a href="#" class="blue-bg"></a></li>
-            <li><a href="#" class="red-bg"></a></li>
-            <li><a href="#" class="yellow-bg"></a></li>
-        </ul>
-    </div> 
-
-    <div>  
-        <h3>Background Image</h3>
-        <ul class="colors-style bg" id="bg">
-            <li><a href="#" class="bg1"></a></li>
-            <li><a href="#" class="bg2"></a></li>
-            <li><a href="#" class="bg3"></a></li>
-            <li><a href="#" class="bg4"></a></li>
-            <li><a href="#" class="bg5"></a></li>
-        </ul>
-    </div>
-
-    <div id="button-reset"><a href="#" class="button color blue boxed">Reset</a></div>
-</div> -->
-<!-- End Switcher -->
-
-
-
-
-
-
-       
+    <div class="container footer-bottom"><span>© Satyavrat Sharma</span><span>Made with curiosity in Bengaluru.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
