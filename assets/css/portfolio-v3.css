@@ -60,6 +60,9 @@ h1 { margin-bottom: 8px; color: var(--heading); font-size: clamp(36px, 4vw, 46px
 .role { margin-bottom: 14px; color: var(--heading); font-size: 18px; font-weight: 600; }
 .intro { max-width: 300px; margin-bottom: 12px; }
 .location { color: var(--muted); font-size: 13px; }
+.resume-download { margin: 18px 0 0; font-size: 13px; font-weight: 700; }
+.resume-download a { display: inline-flex; gap: 8px; align-items: center; padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--heading); }
+.resume-download a:hover { border-color: var(--accent); color: var(--accent); }
 nav { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 40px; }
 nav a { display: flex; align-items: center; gap: 14px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 nav a::before { width: 28px; height: 1px; background: currentColor; content: ""; transition: width .2s; }
