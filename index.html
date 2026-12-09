@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f7f7f2">
   <title>Satyavrat Sharma | Software Engineer</title>
   <link rel="icon" href="images/favicon/favicon.ico">
-  <link rel="stylesheet" href="assets/css/resume.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/js/palette.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
@@ -28,10 +29,21 @@
           <a href="#certifications">Certifications</a>
         </nav>
       </div>
-      <div class="social-links">
-        <a href="https://github.com/satyaim">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://linkedin.com/in/satyavrat-sharma">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="mailto:thisissatyavrat@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      <div class="sidebar-bottom">
+        <div class="palette-control" hidden>
+          <label for="palette">Color palette</label>
+          <select id="palette" aria-describedby="palette-status">
+            <option value="sage">Sage · light</option>
+            <option value="sand">Sand · light</option>
+            <option value="midnight">Midnight · dark</option>
+          </select>
+          <p id="palette-status" role="status"></p>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/satyaim" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://linkedin.com/in/satyavrat-sharma" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="mailto:thisissatyavrat@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </header>
 
@@ -48,7 +60,7 @@
           <article class="entry">
             <p class="date">Feb 2024 — Present</p>
             <div>
-              <h3>Software Engineer II <span>· <a href="https://www.microsoft.com/">Microsoft ↗</a></span></h3>
+              <h3>Software Engineer II <span>· <a href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft ↗<span class="sr-only"> (opens in a new tab)</span></a></span></h3>
               <p>Building M365 Copilot Chat and Cowork experiences for partners, including a production AI agent for the Referrals workspace across chat, UX, and Teams.</p>
               <ul>
                 <li>Helped onboard 21 teams to Azure SRE Agent; 94% of incidents were auto-mitigated and median mitigation time fell from 2.3 days to 70 minutes.</li>
@@ -61,7 +73,7 @@
           <article class="entry">
             <p class="date">Jul 2021 — Feb 2024</p>
             <div>
-              <h3>Software Engineer I <span>· <a href="https://www.microsoft.com/">Microsoft ↗</a></span></h3>
+              <h3>Software Engineer I <span>· <a href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft ↗<span class="sr-only"> (opens in a new tab)</span></a></span></h3>
               <p>Built safer deployment and partner experiences, with a focus on performance and reliability.</p>
               <ul>
                 <li>Improved service availability by 30% through automated safe deployments and health monitoring.</li>
@@ -74,7 +86,7 @@
           <article class="entry">
             <p class="date">Jan 2021 — Jun 2021</p>
             <div>
-              <h3>Software Engineer Intern <span>· <a href="https://zeotap.com/">Zeotap ↗</a></span></h3>
+              <h3>Software Engineer Intern <span>· <a href="https://zeotap.com/" target="_blank" rel="noopener noreferrer">Zeotap ↗<span class="sr-only"> (opens in a new tab)</span></a></span></h3>
               <p>Built a component for first-party web activity collection, integrated 10+ partners and vendors, and scaled tracking APIs on Google Kubernetes Engine.</p>
               <ul class="tags" aria-label="Technologies"><li>Customer data</li><li>APIs</li><li>GKE</li></ul>
             </div>
@@ -82,7 +94,7 @@
           <article class="entry">
             <p class="date">May 2020 — Jul 2020</p>
             <div>
-              <h3>Software Engineer Intern <span>· <a href="https://www.microsoft.com/">Microsoft ↗</a></span></h3>
+              <h3>Software Engineer Intern <span>· <a href="https://www.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft ↗<span class="sr-only"> (opens in a new tab)</span></a></span></h3>
               <p>Developed a metadata-driven sales planning dashboard with visual analytics for revenue estimates and sales forecasting.</p>
             </div>
           </article>
@@ -102,7 +114,7 @@
           <article class="entry">
             <p class="date">Sep 2026</p>
             <div>
-              <h3><a href="https://gentle-water-07018a50f.2.azurestaticapps.net/">Tennis Coach AI <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://gentle-water-07018a50f.2.azurestaticapps.net/" target="_blank" rel="noopener noreferrer">Tennis Coach AI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
               <p>Upload a tennis video for coaching cues generated using ball tracking, posture recognition, and LLM analysis of sampled frames.</p>
               <ul class="tags" aria-label="Project topics"><li>Machine learning</li><li>Computer vision</li><li>LLMs</li></ul>
             </div>
@@ -110,7 +122,7 @@
           <article class="entry">
             <p class="date">Jun 2026</p>
             <div>
-              <h3><a href="https://kind-grass-0285a2200.7.azurestaticapps.net/">Slow Roads <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://kind-grass-0285a2200.7.azurestaticapps.net/" target="_blank" rel="noopener noreferrer">Slow Roads <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
               <p>A vibe-coded browser game built with open-source resources and hardware-accelerated graphics, without prior game development experience.</p>
               <ul class="tags" aria-label="Project topics"><li>Browser game</li><li>GPU</li></ul>
             </div>
@@ -118,7 +130,7 @@
           <article class="entry">
             <p class="date">Mar 2026</p>
             <div>
-              <h3><a href="https://wonderful-flower-011450400.4.azurestaticapps.net/">Personal Stock Screener <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://wonderful-flower-011450400.4.azurestaticapps.net/" target="_blank" rel="noopener noreferrer">Personal Stock Screener <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
               <p>A personal tool for screening stocks and analyzing indices and sector rotation, with AI insights built on open data sources.</p>
               <ul class="tags" aria-label="Project topics"><li>Finance</li><li>Open data</li><li>AI</li></ul>
             </div>
@@ -164,12 +176,34 @@
         <h2 id="recognition-heading">Recognition</h2>
         <div class="entries">
           <article class="entry">
-            <p class="date">2026 &amp; 2025</p>
-            <div><h3>Quality &amp; Security Stars Awards <span>· Microsoft</span></h3><p>Recognized for incident automation and improving the partner lead conversion experience.</p></div>
+            <p class="date">Jul 2026</p>
+            <div>
+              <h3>Quality &amp; Security Stars Award 2026 <span>· Microsoft</span></h3>
+              <p>Automated incident triage using SRE Agent to improve the on-call experience and expand adoption across the organization. SRE Agent mitigated 87% of 100+ incidents in autonomous mode.</p>
+            </div>
           </article>
           <article class="entry">
-            <p class="date">2024 &amp; 2022</p>
-            <div><h3>Microsoft Global Hackathon</h3><p>Second place in the 2024 AI Transformation executive challenge and third place in the 2022 Employee Experience 360 challenge.</p></div>
+            <p class="date">Oct 2025</p>
+            <div>
+              <h3>Quality &amp; Security Stars Award 2025 <span>· Microsoft</span></h3>
+              <p>Enabled partners to convert leads to opportunities in a single click, increasing converted leads by 200%, reducing required clicks by 98%, and cutting the time taken from 10 minutes to 1 minute.</p>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="date">Nov 2024</p>
+            <div>
+              <h3><a href="https://www.credly.com/badges/a1534876-0394-4a8d-be60-abf476bb001a" target="_blank" rel="noopener noreferrer">Microsoft Global Hackathon 2024 Award Winner <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p>Secured 2nd place in the Executive Challenge — AI Transformation for Azure Experiences &amp; Ecosystems.</p>
+              <a class="badge-link" href="https://www.credly.com/badges/a1534876-0394-4a8d-be60-abf476bb001a" target="_blank" rel="noopener noreferrer">View badge <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="date">Dec 2022</p>
+            <div>
+              <h3><a href="https://www.credly.com/badges/2372a6b2-7c32-4047-8a33-5b6ce1360754" target="_blank" rel="noopener noreferrer">Microsoft Global Hackathon 2022 Award Winner <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p>Secured 3rd place in the Employee Experience 360 topic challenge.</p>
+              <a class="badge-link" href="https://www.credly.com/badges/2372a6b2-7c32-4047-8a33-5b6ce1360754" target="_blank" rel="noopener noreferrer">View badge <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
           </article>
         </div>
       </section>
@@ -179,7 +213,7 @@
           <article class="entry">
             <p class="date">Coursera</p>
             <div>
-              <h3><a href="https://www.coursera.org/account/accomplishments/verify/YQYQ8UPD8D9H">Improving Deep Neural Networks <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://www.coursera.org/account/accomplishments/verify/YQYQ8UPD8D9H" target="_blank" rel="noopener noreferrer">Improving Deep Neural Networks <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
               <p>Hyperparameter tuning, regularization and optimization.</p>
               <ul class="tags" aria-label="Certification topics"><li>Deep learning</li><li>Optimization</li></ul>
             </div>
@@ -187,7 +221,7 @@
           <article class="entry">
             <p class="date">Coursera</p>
             <div>
-              <h3><a href="https://www.coursera.org/account/accomplishments/verify/PJWBLSKYCD4N">Neural Networks and Deep Learning <span aria-hidden="true">↗</span></a></h3>
+              <h3><a href="https://www.coursera.org/account/accomplishments/verify/PJWBLSKYCD4N" target="_blank" rel="noopener noreferrer">Neural Networks and Deep Learning <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
               <ul class="tags" aria-label="Certification topics"><li>Neural networks</li><li>Deep learning</li></ul>
             </div>
           </article>
