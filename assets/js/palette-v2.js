@@ -1,13 +1,15 @@
 (() => {
   const control = document.querySelector('.palette-control');
-  const select = document.querySelector('#palette');
+  const options = control.querySelectorAll('input[name="palette"]');
   const status = document.querySelector('#palette-status');
   const palettes = ['sage', 'sand', 'midnight'];
   const storageKey = 'portfolio-palette';
 
   function applyPalette(palette) {
     document.documentElement.dataset.palette = palette;
-    select.value = palette;
+    options.forEach((option) => {
+      option.checked = option.value === palette;
+    });
   }
 
   try {
@@ -18,10 +20,13 @@
     status.textContent = 'Your palette choice cannot be saved in this browser.';
   }
 
-  select.addEventListener('change', () => {
-    applyPalette(select.value);
+  control.addEventListener('change', (event) => {
+    if (!event.target.matches('input[name="palette"]')) return;
+    const palette = event.target.value;
+    if (!palettes.includes(palette)) return;
+    applyPalette(palette);
     try {
-      localStorage.setItem(storageKey, select.value);
+      localStorage.setItem(storageKey, palette);
       status.textContent = '';
     } catch (error) {
       if (error.name !== 'SecurityError' && error.name !== 'QuotaExceededError') throw error;
